@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#e2e8f0"/><stop offset="1" stop-color="#38bdf8"/>
+</linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#0a1020"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="5"/>
+<line x1="45" y1="160" x2="195" y2="60" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/><rect x="98" y="88" width="46" height="40" rx="9" fill="#38bdf8"/><polygon points="40,175 110,95 180,175" fill="#e2e8f0" opacity="0.25"/>
+<text x="120" y="206" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="800" fill="#eef4ff">ARA 1827</text>
+</svg>
