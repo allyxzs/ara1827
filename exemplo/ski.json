@@ -1,0 +1,10 @@
+{
+  "people": 2,
+  "ski_days": 4,
+  "transfer_km": 85,
+  "mode": "shuttle",
+  "pass_per_day": 62,
+  "gear_per_day": 28,
+  "own_gear": false,
+  "arrival_hour": 9
+}
